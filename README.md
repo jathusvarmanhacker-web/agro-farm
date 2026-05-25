@@ -1,19 +1,36 @@
-# 🎈 Blank app template
+# SMART AI FARM SYSTEM
 
-A simple Streamlit app template for you to modify!
+## FEATURES
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+- Fire detection
+- Motion detection
+- Soil monitoring
+- Water level monitoring
+- Buyer/Seller dashboard
+- Firebase cloud connection
+- Real-time alerts
+- Motor control
+- LCD control
+- Buzzer control
 
-### How to run it on your own machine
+## TECHNOLOGIES
 
-1. Install the requirements
+- Arduino UNO
+- Python
+- Streamlit
+- Firebase
+- GitHub
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+## HOW TO RUN
 
-2. Run the app
+### Install Python packages
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+pip install -r requirements.txt
+
+### Start cloud uploader
+
+python serial_to_cloud.py
+
+### Run Streamlit app
+
+streamlit run app.py
